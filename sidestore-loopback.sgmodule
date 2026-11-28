@@ -1,0 +1,9 @@
+#!name=SideStore 本地回环
+#!desc=让 Surge 接管 SideStore 的本地隧道：10.7.0.1 回环反射，装应用、续签不再单独开 LocalDevVPN
+
+[General]
+ipv6-vif = disabled
+tun-included-routes = %INSERT% 10.7.0.1/32
+
+[IP Rewrite]
+10.7.0.1 = reflect
