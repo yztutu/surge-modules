@@ -1,0 +1,10 @@
+#!name=SideStore 续签直连
+#!desc=SideStore 装应用、续签时，苹果签名与账号服务器走直连，不绕代理节点
+
+[Rule]
+DOMAIN,gs.apple.com,DIRECT
+DOMAIN,gsa.apple.com,DIRECT
+DOMAIN,idmsa.apple.com,DIRECT
+DOMAIN,appleid.apple.com,DIRECT
+DOMAIN,developerservices2.apple.com,DIRECT
+DOMAIN,ani.sidestore.io,DIRECT
