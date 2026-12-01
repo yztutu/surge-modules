@@ -1,0 +1,32 @@
+# Naver
+
+# Naver, CHZZK live streaming and Naver Game services.
+# Video is served from pstatic.net (nvelop-livecloud), APIs and chat from naver.com / navercorp.com.
+
+# Core
+
+DOMAIN-SUFFIX,naver.com
+
+DOMAIN-SUFFIX,navercorp.com
+
+
+# Streaming & CDN
+
+DOMAIN-SUFFIX,pstatic.net
+
+
+# Services (covered by the suffixes above, listed for clarity)
+
+DOMAIN-SUFFIX,chzzk.naver.com
+
+DOMAIN-SUFFIX,game.naver.com
+
+DOMAIN-SUFFIX,chat.naver.com
+
+DOMAIN-SUFFIX,nchat.naver.com
+
+DOMAIN-SUFFIX,apis.naver.com
+
+DOMAIN-SUFFIX,livecloud.navercorp.com
+
+DOMAIN-SUFFIX,nelo.navercorp.com
