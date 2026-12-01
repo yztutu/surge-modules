@@ -1,0 +1,14 @@
+# CHZZK video CDN via Los Angeles
+
+# The three hosts that serve CHZZK live video segments.
+# The Telecom-to-Korea path drops packets in bursts, which stalls Surge;
+# these hosts are pinned to the Los Angeles line (clean CN2 path).
+# Add as a RULE-SET with policy = the LA node, ABOVE the naver.list line.
+
+DOMAIN,nvelop-livecloud.pstatic.net
+
+DOMAIN,livecloud.akamaized.net
+
+DOMAIN,livecloud-thumb.akamaized.net
+
+DOMAIN,ex-nlive-streaming.navercdn.com
