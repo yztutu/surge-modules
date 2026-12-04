@@ -1,0 +1,9 @@
+#!name=Roam Control 本机回环
+#!desc=让 Surge 接管 Roam Control 用的 LocalDevVPN 本机隧道：10.7.0.1 回环反射，配对连接不用再单独开 LocalDevVPN，Surge 开增强模式即可
+
+[General]
+ipv6-vif = disabled
+tun-included-routes = %INSERT% 10.7.0.1/32
+
+[IP Rewrite]
+10.7.0.1 = reflect
