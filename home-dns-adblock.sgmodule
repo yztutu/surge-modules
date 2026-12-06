@@ -1,0 +1,7 @@
+#!name=去广告 · 国内App+通用
+#!desc=红果/番茄/抖音等国内App广告域名（abclq/home-dns-adblock 精确+上游名单）+ anti-AD 通用去广告名单，全部 REJECT。名单由 Surge 自动更新。直播插播、朋友圈广告、已缓存广告拦不住，属域名层拦截的固有边界。
+
+[Rule]
+DOMAIN-SET,https://fastly.jsdelivr.net/gh/abclq/home-dns-adblock@main/dist/domains.txt,REJECT
+DOMAIN-SET,https://fastly.jsdelivr.net/gh/abclq/home-dns-adblock@main/dist/upstream-domains.txt,REJECT
+DOMAIN-SET,https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge2.txt,REJECT
